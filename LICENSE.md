@@ -1,8 +1,8 @@
-Character Documentation and Artwork License
+# Character Documentation and Artwork License
 
 Copyright © 2026 hz. Hanfer. All rights reserved.
 
-1. Permitted Uses
+## 1. Permitted Uses
 
 Character profiles, written documentation, and associated media in this repository are publicly accessible for the following purposes:
 
@@ -12,7 +12,7 @@ Character profiles, written documentation, and associated media in this reposito
 
 These permissions are limited to the purposes expressly stated above. Access to, possession of, or permission to download repository materials does not constitute a transfer of ownership or grant additional intellectual property rights.
 
-2. Restricted Uses
+## 2. Restricted Uses
 
 Permission to access, read, copy, or download character documentation does not grant permission to reproduce, redistribute, claim ownership of, or create substantially identical copies of the original characters or their protected creative expressions.
 
@@ -27,7 +27,7 @@ The following activities require explicit written permission from the copyright 
 
 Personal reference copies must not be publicly redistributed, republished, or presented as independently authored original material.
 
-3. Copyright and Ownership
+## 3. Copyright and Ownership
 
 All rights to the original characters, their sufficiently distinctive creative expressions, original written documentation, illustrations, and artwork remain with their respective copyright owner.
 
@@ -37,7 +37,7 @@ Access to or possession of character documentation and associated media does not
 
 Nothing in this license transfers copyright ownership or grants permission to claim authorship of materials belonging to the copyright owner.
 
-4. Pull Requests and Repository Forking
+## 4. Pull Requests and Repository Forking
 
 This repository is provided for public viewing and the limited uses expressly permitted under this license. It is not intended for collaborative development or community-driven modification.
 
@@ -53,7 +53,7 @@ Pull requests and contributions are not accepted.
 
 These requests do not constitute a technical restriction on GitHub's platform functionality. Any reproduction or redistribution of protected materials remains subject to the applicable restrictions established by this license.
 
-5. Permission and Authorization
+## 5. Permission and Authorization
 
 Requests involving character reproduction, adaptation, redistribution, commercial use, licensing, or other activities not expressly permitted by this license must receive explicit written authorization from the copyright owner.
 
@@ -65,13 +65,13 @@ Official correspondence and permission requests may be directed to:
 
 Only correspondence originating from officially designated contact channels should be treated as confirmation of authorization.
 
-6. Acknowledgement of Terms
+## 6. Acknowledgement of Terms
 
 By accessing or using materials covered by this license, users acknowledge the applicable copyright protections, permissions, and restrictions established herein.
 
 Access to publicly available materials does not imply acceptance of additional permissions beyond those expressly granted by this license.
 
-7. Limitations
+## 7. Limitations
 
 This license applies only to materials and activities over which the copyright owner has the necessary rights or authority.
 
@@ -79,7 +79,7 @@ Nothing in this document overrides applicable laws, third-party intellectual pro
 
 The copyright owner does not claim exclusive rights over general ideas, concepts, archetypes, or elements that are not independently protected by applicable intellectual property laws.
 
-8. Reservations of Rights
+## 8. Reservations of Rights
 
 All rights not expressly granted by this license are reserved by the copyright owner.
 
