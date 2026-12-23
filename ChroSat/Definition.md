@@ -1,6 +1,6 @@
 # Chromatic Saturation (ChroSat)
 
-The Chromatic Saturation (ChroSat) is a verse of complex history that is filled with advanced, complex magic and technology, beings such as anthropomorphic, magical, divine, or infernal beings, and renowned figures.
+The Chromatic Saturation (ChroSat) is a verse filled with advanced, complex magic and technology, beings such as anthropomorphic, magical, divine, or infernal beings, and many renowned figures and great events throughout its history.
 
 ## Protagonists:
 
