@@ -1,6 +1,8 @@
-# Character Documentation and Artwork License
-
 [https://github.com/hzhanfer/MyCharacters?tab=License-1-ov-file](https://github.com/hzhanfer/MyCharacters?tab=License-1-ov-file)
+
+---
+
+# Character Documentation and Artwork License
 
 Copyright © 2026 hz. Hanfer. All rights reserved.
 
