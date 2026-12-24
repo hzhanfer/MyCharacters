@@ -65,7 +65,7 @@ Permission granted for one particular purpose does not automatically authorize a
 
 Official correspondence and permission requests may be directed to:
 
-**Email:** hanfer.contact@gmail.com
+**Email:** `hanfer.contact@gmail.com`
 
 Only correspondence originating from officially designated contact channels should be treated as confirmation of authorization.
 
