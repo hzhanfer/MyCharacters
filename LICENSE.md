@@ -83,6 +83,14 @@ Nothing in this document overrides applicable laws, third-party intellectual pro
 
 The copyright owner does not claim exclusive rights over general ideas, concepts, archetypes, or elements that are not independently protected by applicable intellectual property laws.
 
+### Website Publication
+
+Character materials originating from this repository may also be displayed through the copyright owner's personal website or other officially designated platforms.
+
+Their publication or display through these platforms does not grant additional reproduction, modification, redistribution, or usage permissions.
+
+The Character Documentation and Artwork License continues to govern the applicable character materials regardless of their publication or display location.
+
 ## 8. Reservations of Rights
 
 All rights not expressly granted by this license are reserved by the copyright owner.
